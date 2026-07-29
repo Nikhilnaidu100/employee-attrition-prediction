@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>HR Attrition Dashboard</h1>
+
+<div class="stats">
+    <div class="stat-card">
+        <h3>Total Employees</h3>
+        <p>{{ summary["Total Employees"] }}</p>
+    </div>
+    <div class="stat-card">
+        <h3>Attrition Count</h3>
+        <p>{{ summary["Attrition Count"] }}</p>
+    </div>
+    <div class="stat-card">
+        <h3>Attrition Rate</h3>
+        <p>{{ summary["Attrition Rate (%)"] }}%</p>
+    </div>
+</div>
+
+<div class="charts">
+    <div class="chart">
+        <h3>Attrition by Department</h3>
+        <img src="{{ url_for('static', filename='plots/attrition_by_department.png') }}">
+    </div>
+
+    <div class="chart">
+        <h3>Attrition by Gender</h3>
+        <img src="{{ url_for('static', filename='plots/attrition_by_gender.png') }}">
+    </div>
+
+    <div class="chart">
+        <h3>Age Distribution vs Attrition</h3>
+        <img src="{{ url_for('static', filename='plots/attrition_by_age.png') }}">
+    </div>
+
+    <div class="chart">
+        <h3>Income vs Attrition</h3>
+        <img src="{{ url_for('static', filename='plots/attrition_by_income.png') }}">
+    </div>
+
+    <div class="chart">
+        <h3>Correlation Heatmap</h3>
+        <img src="{{ url_for('static', filename='plots/correlation_heatmap.png') }}">
+    </div>
+</div>
+{% endblock %}

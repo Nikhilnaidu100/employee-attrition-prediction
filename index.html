@@ -1,0 +1,190 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<style>
+
+.hero-card{
+    background: linear-gradient(135deg,#1e3a8a,#2563eb);
+    color:white;
+    padding:40px;
+    border-radius:20px;
+    margin-bottom:25px;
+}
+
+.hero-card h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.hero-card p{
+    font-size:18px;
+    line-height:1.8;
+    opacity:0.95;
+}
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:20px;
+}
+
+.info-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+.info-card h3{
+    color:#1e293b;
+    margin-bottom:15px;
+}
+
+.info-card ul{
+    padding-left:20px;
+}
+
+.info-card li{
+    margin-bottom:10px;
+}
+
+.tech-badge{
+    display:inline-block;
+    background:#eff6ff;
+    color:#2563eb;
+    padding:8px 14px;
+    border-radius:25px;
+    margin:5px;
+    font-weight:600;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    margin-top:25px;
+}
+
+.stat-card{
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+.stat-card h2{
+    color:#2563eb;
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.stat-card p{
+    color:#64748b;
+    margin:0;
+}
+
+</style>
+
+<div class="hero-card">
+
+
+<h1>
+    HR Attrition Analytics Dashboard
+</h1>
+
+<p>
+    A data-driven Human Resource Analytics system designed to explore employee demographics,
+    analyze attrition trends, and support workforce decision-making through interactive
+    visualizations and predictive analytics.
+</p>
+
+
+</div>
+
+<div class="stats-grid">
+
+
+<div class="stat-card">
+    <h2>1480</h2>
+    <p>Total Employees</p>
+</div>
+
+<div class="stat-card">
+    <h2>238</h2>
+    <p>Attrition Cases</p>
+</div>
+
+<div class="stat-card">
+    <h2>16.08%</h2>
+    <p>Attrition Rate</p>
+</div>
+
+
+</div>
+
+<div class="info-grid">
+
+
+<div class="info-card">
+
+    <h3>
+        🎯 Project Objectives
+    </h3>
+
+    <ul>
+        <li>Analyze employee demographics and attrition patterns</li>
+        <li>Identify high-risk employee groups</li>
+        <li>Discover key factors influencing employee turnover</li>
+        <li>Generate actionable HR insights</li>
+        <li>Support workforce planning and retention strategies</li>
+    </ul>
+
+</div>
+
+<div class="info-card">
+
+    <h3>
+        📊 Key Features
+    </h3>
+
+    <ul>
+        <li>Interactive EDA Visualizations</li>
+        <li>Department-wise Attrition Analysis</li>
+        <li>Income and Age Trend Analysis</li>
+        <li>Correlation Heatmap</li>
+        <li>Employee Attrition Prediction</li>
+        <li>CSV Batch Prediction Support</li>
+    </ul>
+
+</div>
+
+
+</div>
+
+<div class="info-card" style="margin-top:20px;">
+
+
+<h3>
+    🛠 Technologies Used
+</h3>
+
+<div style="margin-top:15px;">
+
+    <span class="tech-badge">Python</span>
+    <span class="tech-badge">Flask</span>
+    <span class="tech-badge">Pandas</span>
+    <span class="tech-badge">NumPy</span>
+    <span class="tech-badge">Matplotlib</span>
+    <span class="tech-badge">Seaborn</span>
+    <span class="tech-badge">Scikit-Learn</span>
+    <span class="tech-badge">Machine Learning</span>
+
+</div>
+
+
+</div>
+
+{% endblock %}
